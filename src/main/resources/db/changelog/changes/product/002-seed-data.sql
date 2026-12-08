@@ -1,0 +1,14 @@
+--liquibase formatted sql
+
+--changeset stickin:seed-product-1 context:local
+INSERT INTO oms_product (id, name, price, sku, status) VALUES
+    ('22222222-2222-2222-2222-222222222201', 'Wireless Mouse', 29.99, 'SKU-WM-001', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222202', 'Mechanical Keyboard', 89.50, 'SKU-MK-002', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222203', '27-inch Monitor', 249.00, 'SKU-MON-003', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222204', 'USB-C Hub', 45.75, 'SKU-HUB-004', 'INACTIVE'),
+    ('22222222-2222-2222-2222-222222222205', 'Laptop Stand', 35.00, 'SKU-STD-005', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222206', 'Webcam HD', 59.99, 'SKU-CAM-006', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222207', 'Noise Cancelling Headphones', 199.99, 'SKU-HP-007', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222208', 'External SSD 1TB', 119.00, 'SKU-SSD-008', 'INACTIVE'),
+    ('22222222-2222-2222-2222-222222222209', 'Desk Lamp LED', 24.50, 'SKU-LAMP-009', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222210', 'Ergonomic Office Chair', 329.00, 'SKU-CHR-010', 'ACTIVE');

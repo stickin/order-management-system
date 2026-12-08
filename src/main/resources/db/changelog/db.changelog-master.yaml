@@ -1,3 +1,20 @@
 databaseChangeLog:
   - include:
-      file: db/changelog/changes/001-initial-schema.yaml
+      file: db/changelog/changes/common/001-initial-schema.yaml
+  - include:
+      file: db/changelog/changes/customer/001-initial-schema.yaml
+  - include:
+      file: db/changelog/changes/inventory/001-initial-schema.yaml
+  - include:
+      file: db/changelog/changes/order/001-initial-schema.yaml
+  - include:
+      file: db/changelog/changes/payment/001-initial-schema.yaml
+  - include:
+      file: db/changelog/changes/product/001-initial-schema.yaml
+
+  - include:
+      file: db/changelog/changes/customer/002-seed-data.sql
+  - include:
+      file: db/changelog/changes/product/002-seed-data.sql
+  - include:
+      file: db/changelog/changes/inventory/002-seed-data.sql

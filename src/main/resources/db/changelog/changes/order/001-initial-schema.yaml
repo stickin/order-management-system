@@ -1,0 +1,100 @@
+databaseChangeLog:
+- changeSet:
+    id: 1796653235442-4
+    author: stickin (generated)
+    changes:
+    - createTable:
+        columns:
+        - column:
+            constraints:
+              nullable: false
+              primaryKey: true
+              primaryKeyName: oms_orderPK
+            name: id
+            type: UUID
+        - column:
+            name: created_at
+            type: TIMESTAMP(6) WITH TIME ZONE
+        - column:
+            constraints:
+              nullable: false
+            name: customer_id
+            type: UUID
+        - column:
+            constraints:
+              nullable: false
+            name: status
+            type: VARCHAR(255)
+        - column:
+            name: total_amount
+            type: numeric(38, 2)
+        tableName: oms_order
+- changeSet:
+    id: 1796653235442-5
+    author: stickin (generated)
+    changes:
+    - createTable:
+        columns:
+        - column:
+            constraints:
+              nullable: false
+              primaryKey: true
+              primaryKeyName: oms_order_itemPK
+            name: id
+            type: UUID
+        - column:
+            name: product_id
+            type: UUID
+        - column:
+            name: product_name
+            type: VARCHAR(255)
+        - column:
+            constraints:
+              nullable: false
+            name: quantity
+            type: INTEGER
+        - column:
+            name: sku
+            type: VARCHAR(255)
+        - column:
+            name: unit_price
+            type: numeric(38, 2)
+        - column:
+            constraints:
+              nullable: false
+            name: order_id
+            type: UUID
+        tableName: oms_order_item
+- changeSet:
+    id: 1796653235442-11
+    author: stickin (generated)
+    changes:
+    - createIndex:
+        columns:
+        - column:
+            name: customer_id
+        indexName: idx_oms_order_customer_id
+        tableName: oms_order
+- changeSet:
+    id: 1796653235442-13
+    author: stickin (generated)
+    changes:
+    - createIndex:
+        columns:
+        - column:
+            name: order_id
+        indexName: idx_order_item_order_id
+        tableName: oms_order_item
+- changeSet:
+    id: 1796653235442-15
+    author: stickin (generated)
+    changes:
+    - addForeignKeyConstraint:
+        baseColumnNames: order_id
+        baseTableName: oms_order_item
+        constraintName: FK8farwxapvhb613w4uodbqfoya
+        deferrable: false
+        initiallyDeferred: false
+        referencedColumnNames: id
+        referencedTableName: oms_order
+        validate: true

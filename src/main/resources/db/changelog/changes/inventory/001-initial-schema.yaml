@@ -1,0 +1,38 @@
+databaseChangeLog:
+- changeSet:
+    id: 1796653235442-8
+    author: stickin (generated)
+    changes:
+    - createTable:
+        columns:
+        - column:
+            constraints:
+              nullable: false
+              primaryKey: true
+              primaryKeyName: oms_stock_itemPK
+            name: id
+            type: UUID
+        - column:
+            constraints:
+              nullable: false
+            name: available_quantity
+            type: INTEGER
+        - column:
+            name: product_id
+            type: UUID
+        - column:
+            constraints:
+              nullable: false
+            name: reserved_quantity
+            type: INTEGER
+        tableName: oms_stock_item
+- changeSet:
+    id: 1796653235442-14
+    author: stickin (generated)
+    changes:
+    - createIndex:
+        columns:
+        - column:
+            name: product_id
+        indexName: idx_stock_item_product_id
+        tableName: oms_stock_item

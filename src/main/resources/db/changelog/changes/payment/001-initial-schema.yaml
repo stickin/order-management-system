@@ -1,0 +1,44 @@
+databaseChangeLog:
+- changeSet:
+    id: 1796653235442-6
+    author: stickin (generated)
+    changes:
+    - createTable:
+        columns:
+        - column:
+            constraints:
+              nullable: false
+              primaryKey: true
+              primaryKeyName: oms_paymentPK
+            name: id
+            type: UUID
+        - column:
+            name: amount
+            type: numeric(38, 2)
+        - column:
+            name: created_at
+            type: TIMESTAMP(6) WITH TIME ZONE
+        - column:
+            constraints:
+              nullable: false
+            name: order_id
+            type: UUID
+        - column:
+            constraints:
+              nullable: false
+            name: status
+            type: VARCHAR(255)
+        - column:
+            name: transaction_id
+            type: VARCHAR(255)
+        tableName: oms_payment
+- changeSet:
+    id: 1796653235442-12
+    author: stickin (generated)
+    changes:
+    - createIndex:
+        columns:
+        - column:
+            name: order_id
+        indexName: idx_oms_payment_order_id
+        tableName: oms_payment

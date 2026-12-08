@@ -1,0 +1,37 @@
+databaseChangeLog:
+- changeSet:
+    id: 1796653235442-3
+    author: stickin (generated)
+    changes:
+    - createTable:
+        columns:
+        - column:
+            constraints:
+              nullable: false
+              primaryKey: true
+              primaryKeyName: oms_customerPK
+            name: id
+            type: UUID
+        - column:
+            name: email
+            type: VARCHAR(255)
+        - column:
+            name: first_name
+            type: VARCHAR(255)
+        - column:
+            name: last_name
+            type: VARCHAR(255)
+        - column:
+            constraints:
+              nullable: false
+            name: status
+            type: VARCHAR(255)
+        tableName: oms_customer
+- changeSet:
+    id: 1796653235442-9
+    author: stickin (generated)
+    changes:
+    - addUniqueConstraint:
+        columnNames: email
+        constraintName: UC_OMS_CUSTOMEREMAIL_COL
+        tableName: oms_customer

@@ -1,6 +1,6 @@
 databaseChangeLog:
 - changeSet:
-    id: 1795190160240-1
+    id: 1796653235442-1
     author: stickin (generated)
     changes:
     - createTable:
@@ -48,7 +48,7 @@ databaseChangeLog:
             type: VARCHAR(255)
         tableName: event_publication
 - changeSet:
-    id: 1795190160240-2
+    id: 1796653235442-2
     author: stickin (generated)
     changes:
     - createTable:
@@ -95,74 +95,3 @@ databaseChangeLog:
             name: status
             type: VARCHAR(255)
         tableName: event_publication_archive
-- changeSet:
-    id: 1795190160240-3
-    author: stickin (generated)
-    changes:
-    - createTable:
-        columns:
-        - column:
-            constraints:
-              nullable: false
-              primaryKey: true
-              primaryKeyName: oms_customerPK
-            name: id
-            type: UUID
-        tableName: oms_customer
-- changeSet:
-    id: 1795190160240-4
-    author: stickin (generated)
-    changes:
-    - createTable:
-        columns:
-        - column:
-            constraints:
-              nullable: false
-              primaryKey: true
-              primaryKeyName: oms_orderPK
-            name: id
-            type: UUID
-        tableName: oms_order
-- changeSet:
-    id: 1795190160240-5
-    author: stickin (generated)
-    changes:
-    - createTable:
-        columns:
-        - column:
-            constraints:
-              nullable: false
-              primaryKey: true
-              primaryKeyName: oms_paymentPK
-            name: id
-            type: UUID
-        tableName: oms_payment
-- changeSet:
-    id: 1795190160240-6
-    author: stickin (generated)
-    changes:
-    - createTable:
-        columns:
-        - column:
-            constraints:
-              nullable: false
-              primaryKey: true
-              primaryKeyName: oms_productPK
-            name: id
-            type: UUID
-        tableName: oms_product
-- changeSet:
-    id: 1795190160240-7
-    author: stickin (generated)
-    changes:
-    - createTable:
-        columns:
-        - column:
-            constraints:
-              nullable: false
-              primaryKey: true
-              primaryKeyName: oms_stock_itemPK
-            name: id
-            type: UUID
-        tableName: oms_stock_item
-
